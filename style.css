@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #e0f2fe 0%, #fbcfe8 50%, #e9d5ff 100%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: #334155;
+    overflow-x: hidden;
+}
+
+.header {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(2, 132, 199, 0.4), rgba(244, 114, 182, 0.4)), url('foto1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(3.5rem, 12vw, 6rem);
+    margin-bottom: 20px;
+    text-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.intro-texto {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.3);
+    animation: fadeIn 2.5s ease-in;
+}
+
+.scroll-aviso {
+    margin-top: 50px;
+    font-weight: 600;
+    animation: bounce 2s infinite;
+}
+
+.setinha { font-size: 2.5rem; }
+
+.timeline {
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 20px;
+}
+
+.memoria {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 30px;
+    margin-bottom: 120px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.memoria.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.memoria img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    border: 5px solid white;
+}
+
+.musica {
+    display: block;
+    margin-top: 15px;
+    font-style: italic;
+    color: #be185d;
+    font-weight: 600;
+}
+
+.pedido-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(15px);
+    text-align: center;
+}
+
+.texto-final h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4rem;
+    color: #0284c7;
+    margin-bottom: 15px;
+}
+
+.texto-final h3 {
+    color: #db2777;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.btn-group {
+    position: relative;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    min-height: 80px;
+    width: 100%;
+}
+
+#sim {
+    padding: 18px 60px;
+    background: linear-gradient(45deg, #0284c7, #db2777);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(219, 39, 119, 0.4);
+    transition: 0.3s;
+}
+
+#sim:hover { transform: scale(1.15) rotate(-2deg); }
+
+#nao {
+    padding: 15px 35px;
+    background: #ffffff;
+    color: #94a3b8;
+    border: 1px solid #e2e8f0;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+    0%, 100% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+}
